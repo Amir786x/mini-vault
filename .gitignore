@@ -1,0 +1,5 @@
+target/
+.idea/
+*.iml
+# Never upload a password vault, even an encrypted one
+*.vault
