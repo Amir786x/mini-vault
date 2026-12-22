@@ -22,7 +22,7 @@ public class VaultWindow extends JFrame {
         super("mini-vault");
         this.file = file;
         setDefaultCloseOperation(EXIT_ON_CLOSE);
-        setSize(760, 520);
+        setSize(860, 560);
         setLocationRelativeTo(null);
         idle.setRepeats(false);
 
