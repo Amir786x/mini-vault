@@ -1,8 +1,12 @@
 # mini-vault
 
+[![Tests](https://github.com/Amir786x/mini-vault/actions/workflows/tests.yml/badge.svg)](https://github.com/Amir786x/mini-vault/actions/workflows/tests.yml)
+
 A small password vault written in Java, with its own window and an encrypted file.
 
 This is a project for learning how password managers work. For real passwords, use an established one such as KeePassXC, which has been checked by security experts.
+
+![The vault unlocked, with passwords hidden](docs/vault.png)
 
 ## Run it
 
